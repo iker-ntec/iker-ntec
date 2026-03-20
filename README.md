@@ -1,5 +1,9 @@
 ## Hi there 👋
 
+- 🔭 I’m currently working on NASA
+- 🌱 I’m currently learning React
+- 👯 I’m looking to collaborate on Open Source
+- 📫 How to reach me: ete@sech.net
 <!--
 **iker-ntec/iker-ntec** is a ✨ _special_ ✨ repository because its `README.md` (this file) appears on your GitHub profile.
 
